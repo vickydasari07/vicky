@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DASARI VIVEK | Cyber Security Specialist & Developer</title>
+  <meta name="description" content="Official cybersecurity and development portfolio of Dasari Vivek — B.Tech Cyber Security student at Acharya Nagarjuna University. Exploring vulnerabilities, building secure digital experiences.">
+  <meta name="theme-color" content="#020911">
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark">
+  <!-- Glowing Cursor & Ambient Spotlight -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Background Canvas Grid & Cyber Ambient -->
+  <canvas id="cyberCanvas" class="cyber-canvas" aria-hidden="true"></canvas>
+  <div class="cyber-scanlines" aria-hidden="true"></div>
+  <div class="cyber-vignette" aria-hidden="true"></div>
+
+  <!-- Global Header / Navigation -->
+  <header class="cyber-header" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Vivek Homepage">
+        <span class="brand-bracket">[</span>
+        <span class="brand-core">VIVEK</span>
+        <span class="brand-tag">SEC.OS</span>
+        <span class="brand-bracket">]</span>
+      </a>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="#about" class="nav-link"><span class="nav-num">01.</span>ABOUT</a>
+        <a href="#education" class="nav-link"><span class="nav-num">02.</span>EDUCATION</a>
+        <a href="#skills" class="nav-link"><span class="nav-num">03.</span>SKILLS</a>
+        <a href="#projects" class="nav-link"><span class="nav-num">04.</span>PROJECTS</a>
+        <a href="#strengths" class="nav-link"><span class="nav-num">05.</span>STRENGTHS</a>
+        <a href="#objective" class="nav-link"><span class="nav-num">06.</span>MISSION</a>
+        <a href="#contact" class="nav-link"><span class="nav-num">07.</span>CONTACT</a>
+      </nav>
+
+      <div class="nav-action">
+        <div class="sys-badge-mini">
+          <span class="pulse-indicator"></span>
+          <span class="sys-label">SEC://ACTIVE</span>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        
+        <!-- Live Security Terminal Status Banner -->
+        <div class="cyber-status-bar reveal-fade">
+          <div class="status-chip">
+            <span class="status-pulse-dot"></span>
+            <span class="status-text">SYSTEM STATUS: <strong>ONLINE</strong></span>
+          </div>
+          <div class="status-divider">/</div>
+          <div class="status-chip">
+            <span class="shield-icon">🛡️</span>
+            <span class="status-text">SECURITY LEVEL: <strong class="glow-accent">ACTIVE</strong></span>
+          </div>
+          <div class="status-divider">/</div>
+          <div class="status-chip desktop-only">
+            <span class="status-node">NODE: ANU-AP-01</span>
+          </div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-content reveal-left">
+            <div class="hero-pre-badge">
+              <span class="pre-bracket">&lt;</span>
+              <span class="pre-text">SECURITY ANALYST & DEVELOPER PROTOCOL</span>
+              <span class="pre-bracket">/&gt;</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-name" data-value="DASARI VIVEK">DASARI VIVEK</span>
+            </h1>
+
+            <h2 class="hero-subtitle">
+              Cyber Security Student <span class="cyan-pipe">|</span> Aspiring Ethical Hacker <span class="cyan-pipe">|</span> Developer
+            </h2>
+
+            <p class="hero-tagline">
+              &ldquo;Exploring vulnerabilities. Building secure digital experiences.&rdquo;
+            </p>
+
+            <p class="hero-summary">
+              Undergraduate engineer at Acharya Nagarjuna University specializing in offensive-defense cyber methodologies, resilient systems, and secure web architectures.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span class="btn-text">VIEW MY PROJECTS</span>
+                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <span class="btn-text">CONTACT ME</span>
+                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </a>
+            </div>
+
+            <!-- Social Links (GitHub & LinkedIn) -->
+            <div class="hero-socials">
+              <span class="social-label">SECURE CHANNELS:</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Futuristic Profile Visual / Terminal Frame -->
+          <div class="hero-visual reveal-right">
+            <div class="cyber-frame-wrapper">
+              <div class="frame-corner top-left"></div>
+              <div class="frame-corner top-right"></div>
+              <div class="frame-corner bottom-left"></div>
+              <div class="frame-corner bottom-right"></div>
+              
+              <div class="terminal-card">
+                <div class="terminal-bar">
+                  <div class="term-dots">
+                    <span class="term-dot red"></span>
+                    <span class="term-dot yellow"></span>
+                    <span class="term-dot green"></span>
+                  </div>
+                  <div class="term-title">sec_agent_id://VIVEK-ANU-076</div>
+                  <div class="term-ping">24ms</div>
+                </div>
+
+                <div class="cyber-avatar-container">
+                  <!-- Vector Biometric Cybersecurity Identity Graphic -->
+                  <div class="cyber-avatar-graphic">
+                    <svg class="radar-sweep" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="100" cy="100" r="90" fill="none" stroke="#0E4D4F" stroke-width="1.5" stroke-dasharray="4 4"/>
+                      <circle cx="100" cy="100" r="70" fill="none" stroke="#087F80" stroke-width="1"/>
+                      <circle cx="100" cy="100" r="45" fill="none" stroke="#0FF6EC" stroke-width="1.5" stroke-dasharray="8 6"/>
+                      <circle cx="100" cy="100" r="18" fill="rgba(15, 246, 236, 0.15)" stroke="#0FF6EC" stroke-width="2"/>
+                      
+                      <!-- Crosshairs -->
+                      <line x1="10" y1="100" x2="190" y2="100" stroke="#0E4D4F" stroke-width="0.8"/>
+                      <line x1="100" y1="10" x2="100" y2="190" stroke="#0E4D4F" stroke-width="0.8"/>
+                      
+                      <!-- Rotating Reticle -->
+                      <g class="rotating-reticle">
+                        <path d="M 100 20 A 80 80 0 0 1 180 100" fill="none" stroke="#0FF6EC" stroke-width="2.5" stroke-linecap="round"/>
+                        <circle cx="180" cy="100" r="4" fill="#0FF6EC"/>
+                      </g>
+                    </svg>
+
+                    <!-- Monogram / Cyber Shield Symbol -->
+                    <div class="avatar-core-icon">
+                      <svg width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <path d="M9 12l2 2 4-4" stroke="#00D9D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      <div class="avatar-title">DASARI VIVEK</div>
+                      <div class="avatar-subtitle">B.TECH CYBER SECURITY</div>
+                    </div>
+                  </div>
+
+                  <div class="biometric-readout">
+                    <div class="readout-row">
+                      <span class="readout-key">ID:</span>
+                      <span class="readout-val">DV-2025-ANU</span>
+                    </div>
+                    <div class="readout-row">
+                      <span class="readout-key">AUTHORITY:</span>
+                      <span class="readout-val glow-cyan">CYBER SEC SPECIALIST</span>
+                    </div>
+                    <div class="readout-row">
+                      <span class="readout-key">ENCRYPTION:</span>
+                      <span class="readout-val">AES-256-GCM</span>
+                    </div>
+                    <div class="readout-row">
+                      <span class="readout-key">STATUS:</span>
+                      <span class="readout-val text-green">VERIFIED READY</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="terminal-footer">
+                  <div class="terminal-prompt">$ ./verify_integrity.sh --strict</div>
+                  <div class="terminal-reply">[OK] System authenticated. Zero critical anomalies.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. ABOUT ME SECTION -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-tag"><span class="tag-hash">#</span> SEC_LOG_01</div>
+          <h2 class="section-title">ABOUT ME</h2>
+          <p class="section-subtitle">Profile dossier and background overview</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Column 1: Narrative & Philosophy -->
+          <div class="about-narrative-card reveal-left">
+            <div class="card-glow-edge"></div>
+            <div class="card-meta">
+              <span class="term-text">ROOT//BIOGRAPHY</span>
+              <span class="term-chip">ANU_ACAD_PROFILE</span>
+            </div>
+
+            <h3 class="narrative-heading">
+              Second-Year Cyber Security Scholar at <span class="highlight-cyan">Acharya Nagarjuna University</span>
+            </h3>
+
+            <p class="narrative-p">
+              I am <strong>Dasari Vivek</strong>, an undergraduate engineer with an intense passion for cybersecurity and a profound interest in <strong>ethical hacking</strong> and systems security. Currently pursuing my B.Tech in Cyber Security (2025–2029), I dedicate my focus to understanding the intricate architecture of secure systems and discovering vulnerabilities before threat actors exploit them.
+            </p>
+
+            <p class="narrative-p">
+              Beyond defense theory, I bring solid foundations in <strong>programming and web technologies</strong>. I believe that constructing bulletproof digital defenses begins with thoroughly understanding how applications, databases, and networks are engineered from the ground up.
+            </p>
+
+            <p class="narrative-p">
+              My approach blends rigorous <strong>analytical thinking, creative problem-solving, and continuous experimentation</strong> to systematically identify security weaknesses and implement robust mitigation frameworks.
+            </p>
+
+            <div class="key-traits-grid">
+              <div class="trait-box">
+                <span class="trait-icon">🔍</span>
+                <div>
+                  <h4 class="trait-name">Vulnerability Focus</h4>
+                  <p class="trait-desc">Interest in identifying security weaknesses & attack surfaces.</p>
+                </div>
+              </div>
+              <div class="trait-box">
+                <span class="trait-icon">⚡</span>
+                <div>
+                  <h4 class="trait-name">Analytical Rigor</h4>
+                  <p class="trait-desc">Disciplined problem-solving driven by logic & systems thinking.</p>
+                </div>
+              </div>
+              <div class="trait-box">
+                <span class="trait-icon">💻</span>
+                <div>
+                  <h4 class="trait-name">Full-Stack Awareness</h4>
+                  <p class="trait-desc">Hands-on grasp of code, web logic, protocols, and databases.</p>
+                </div>
+              </div>
+              <div class="trait-box">
+                <span class="trait-icon">🛡️</span>
+                <div>
+                  <h4 class="trait-name">Ethical Integrity</h4>
+                  <p class="trait-desc">Committed to legal, responsible, and defensive disclosures.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Security Dossier & Interactive Terminal -->
+          <div class="about-dossier-card reveal-right">
+            <div class="dossier-header">
+              <span class="dossier-title">CYBER INTEL CONSOLE</span>
+              <span class="dossier-status">LIVE MONITOR</span>
+            </div>
+
+            <div class="dossier-content">
+              <!-- Interactive Terminal Output -->
+              <div class="terminal-screen" id="terminalLog">
+                <div class="log-line"><span class="log-prompt">user@vivek-sec:~$</span> cat identity.json</div>
+                <div class="log-json">
+{
+  <span class="json-key">"name"</span>: <span class="json-val">"Dasari Vivek"</span>,
+  <span class="json-key">"degree"</span>: <span class="json-val">"B.Tech in Cyber Security"</span>,
+  <span class="json-key">"institution"</span>: <span class="json-val">"Acharya Nagarjuna University"</span>,
+  <span class="json-key">"academic_year"</span>: <span class="json-val">"2nd Year (2025-2029)"</span>,
+  <span class="json-key">"core_interest"</span>: <span class="json-val">"Ethical Hacking & Vulnerability Assessment"</span>,
+  <span class="json-key">"status"</span>: <span class="json-val glow-cyan">"Seeking Cyber Security Internship"</span>
+}</div>
+                <div class="log-line"><span class="log-prompt">user@vivek-sec:~$</span> run security_audit --focus=mindset</div>
+                <div class="log-output">
+[+] Methodical vulnerability assessment approach.<br>
+[+] Strong foundational programming in Python, C, C++, Java, JS.<br>
+[+] Proactive analytical mindset with high attention to detail.<br>
+[✓] Status: Ready for rigorous security challenges.
+                </div>
+              </div>
+
+              <!-- Quick Dossier Metadata Blocks -->
+              <div class="dossier-stats-grid">
+                <div class="dossier-stat-item">
+                  <span class="dossier-stat-label">CURRENT CGPA</span>
+                  <span class="dossier-stat-value">9.0</span>
+                  <span class="dossier-stat-sub">Acharya Nagarjuna Univ</span>
+                </div>
+                <div class="dossier-stat-item">
+                  <span class="dossier-stat-label">INTERMEDIATE</span>
+                  <span class="dossier-stat-value">97.4%</span>
+                  <span class="dossier-stat-sub">State Top Tier</span>
+                </div>
+                <div class="dossier-stat-item">
+                  <span class="dossier-stat-label">DISCIPLINE</span>
+                  <span class="dossier-stat-value glow-cyan">Cyber Sec</span>
+                  <span class="dossier-stat-sub">Offense / Defense</span>
+                </div>
+                <div class="dossier-stat-item">
+                  <span class="dossier-stat-label">AVAILABILITY</span>
+                  <span class="dossier-stat-value text-green">Internship</span>
+                  <span class="dossier-stat-sub">Summer / Semester</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION SECTION -->
+    <section id="education" class="section-padding bg-alt">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-tag"><span class="tag-hash">#</span> SEC_LOG_02</div>
+          <h2 class="section-title">EDUCATION TIMELINE</h2>
+          <p class="section-subtitle">Academic milestones and scholastic credentials</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line"></div>
+
+          <!-- Education Item 1: B.Tech -->
+          <div class="timeline-item reveal-fade">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-glow"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-badge-row">
+                <span class="edu-badge active">CURRENT DEGREE</span>
+                <span class="edu-period">2025 – 2029</span>
+              </div>
+              <h3 class="edu-degree">B.Tech – Cyber Security</h3>
+              <h4 class="edu-institution">Acharya Nagarjuna University</h4>
+              <div class="edu-score-chip">
+                <span class="score-label">ACADEMIC STANDING:</span>
+                <span class="score-value">CGPA 9.0</span>
+              </div>
+              <p class="edu-desc">
+                Specialized undergraduate curriculum covering network security, operating system internals, cryptographic algorithms, vulnerability identification, and secure software development lifecycles.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education Item 2: Intermediate -->
+          <div class="timeline-item reveal-fade">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-badge-row">
+                <span class="edu-badge">INTERMEDIATE (10+2)</span>
+                <span class="edu-period">2023 – 2025</span>
+              </div>
+              <h3 class="edu-degree">Higher Secondary Education</h3>
+              <h4 class="edu-institution">Thandra Paparaya Junior College, Bobbili</h4>
+              <div class="edu-score-chip">
+                <span class="score-label">FINAL SCORE:</span>
+                <span class="score-value">97.4%</span>
+              </div>
+              <p class="edu-desc">
+                Demonstrated outstanding academic excellence in Mathematics, Physics, and Chemistry, laying a powerful foundation for rigorous analytical computation and algorithmic thinking.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education Item 3: Class X -->
+          <div class="timeline-item reveal-fade">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-badge-row">
+                <span class="edu-badge">SECONDARY SCHOOL (CLASS X)</span>
+                <span class="edu-period">2023</span>
+              </div>
+              <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
+              <h4 class="edu-institution">Z.P.H.S. Chinakuduma</h4>
+              <div class="edu-score-chip">
+                <span class="score-label">FINAL SCORE:</span>
+                <span class="score-value">85%</span>
+              </div>
+              <p class="edu-desc">
+                Solid foundational education marked by consistent analytical curiosity, discipline, and early technological affinity.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-tag"><span class="tag-hash">#</span> SEC_LOG_03</div>
+          <h2 class="section-title">TECHNICAL SKILLS</h2>
+          <p class="section-subtitle">Verified technical proficiencies across four domain pillars</p>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Category 1: Programming -->
+          <div class="skill-category-card reveal-fade">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <span class="skill-sub">PILLAR 01</span>
+                <h3 class="skill-cat-title">PROGRAMMING</h3>
+              </div>
+            </div>
+            <p class="skill-cat-desc">Core languages utilized for automation, logic development, and security scripts.</p>
+            <div class="skills-pill-group">
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">Python</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">C</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">C++</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">Java</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">JavaScript</span>
+              </div>
+            </div>
+            <div class="skill-footer-telemetry">
+              <span>ACTIVE STACK</span>
+              <span>SYNTAX & LOGIC</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Technologies -->
+          <div class="skill-category-card reveal-fade">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div>
+                <span class="skill-sub">PILLAR 02</span>
+                <h3 class="skill-cat-title">WEB TECHNOLOGIES</h3>
+              </div>
+            </div>
+            <p class="skill-cat-desc">Architectural knowledge of frontend frameworks, DOM manipulation, and responsive UX.</p>
+            <div class="skills-pill-group">
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">HTML</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">CSS</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">React.js</span>
+              </div>
+            </div>
+            <div class="skill-footer-telemetry">
+              <span>INTERFACE LAYER</span>
+              <span>WEB ENGINE</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Cybersecurity & Networking -->
+          <div class="skill-category-card highlight-border reveal-fade">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <span class="skill-sub">PILLAR 03</span>
+                <h3 class="skill-cat-title">CYBERSECURITY & NETWORKING</h3>
+              </div>
+            </div>
+            <p class="skill-cat-desc">Foundational principles in cyber defense, vulnerability recognition, and protocol topology.</p>
+            <div class="skills-pill-group">
+              <div class="tech-pill active-glow">
+                <span class="tech-indicator green"></span>
+                <span class="tech-name">Networking Fundamentals</span>
+              </div>
+              <div class="tech-pill active-glow">
+                <span class="tech-indicator green"></span>
+                <span class="tech-name">Ethical Hacking Fundamentals</span>
+              </div>
+            </div>
+            <div class="skill-footer-telemetry">
+              <span>DEFENSE & AUDIT</span>
+              <span>PROTOCOL LEVEL</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Platforms -->
+          <div class="skill-category-card reveal-fade">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <div>
+                <span class="skill-sub">PILLAR 04</span>
+                <h3 class="skill-cat-title">TOOLS & PLATFORMS</h3>
+              </div>
+            </div>
+            <p class="skill-cat-desc">Development environments, database management systems, cloud backends, and UI tools.</p>
+            <div class="skills-pill-group">
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">Linux</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">MySQL</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">Firebase</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">VS Code</span>
+              </div>
+              <div class="tech-pill">
+                <span class="tech-indicator"></span>
+                <span class="tech-name">Figma</span>
+              </div>
+            </div>
+            <div class="skill-footer-telemetry">
+              <span>SYSTEM UTILITIES</span>
+              <span>DEPLOY & DESIGN</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="section-padding bg-alt">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-tag"><span class="tag-hash">#</span> SEC_LOG_04</div>
+          <h2 class="section-title">FEATURED PROJECTS</h2>
+          <p class="section-subtitle">Architectural concepts and cybersecurity research initiatives</p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- PROJECT 01 CARD -->
+          <div class="project-card reveal-left">
+            <div class="card-glow-edge"></div>
+            
+            <!-- Project Cyber Visualization -->
+            <div class="project-graphic-frame">
+              <div class="frame-tag-top">
+                <span>MODULE://FORENSICS</span>
+                <span class="tag-id">PRJ-01</span>
+              </div>
+              
+              <!-- Custom SVG Cyber Forensics Illustration -->
+              <div class="project-svg-wrap">
+                <svg viewBox="0 0 400 220" class="project-svg" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Digital Evidence Grid -->
+                  <defs>
+                    <linearGradient id="forensicGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#0FF6EC" stop-opacity="0.8"/>
+                      <stop offset="100%" stop-color="#087F80" stop-opacity="0.2"/>
+                    </linearGradient>
+                    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                      <circle cx="2" cy="2" r="1" fill="#0E4D4F"/>
+                    </pattern>
+                  </defs>
+                  
+                  <rect width="400" height="220" fill="#04151C"/>
+                  <rect width="400" height="220" fill="url(#dotGrid)"/>
+                  
+                  <!-- Memory / Evidence Blocks -->
+                  <rect x="40" y="45" width="140" height="60" rx="4" fill="#070D15" stroke="#0E4D4F" stroke-width="1.5"/>
+                  <rect x="220" y="45" width="140" height="60" rx="4" fill="#070D15" stroke="#0E4D4F" stroke-width="1.5"/>
+                  <rect x="130" y="130" width="140" height="65" rx="4" fill="#070D15" stroke="#0FF6EC" stroke-width="1.5"/>
+                  
+                  <!-- Data Links / Bus Lines -->
+                  <path d="M 110 105 L 110 160 L 130 160" fill="none" stroke="#0FF6EC" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  <path d="M 290 105 L 290 160 L 270 160" fill="none" stroke="#0FF6EC" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  
+                  <!-- Forensic Nodes & Icons -->
+                  <text x="55" y="70" fill="#0FF6EC" font-family="JetBrains Mono" font-size="10">EVIDENCE SOURCE</text>
+                  <text x="55" y="90" fill="#9BAFB2" font-family="JetBrains Mono" font-size="9">RAW_IMG_0x4F89.dd</text>
+                  
+                  <text x="235" y="70" fill="#0FF6EC" font-family="JetBrains Mono" font-size="10">TIMELINE LOGS</text>
+                  <text x="235" y="90" fill="#9BAFB2" font-family="JetBrains Mono" font-size="9">SHA-256 INTEGRITY</text>
+                  
+                  <text x="145" y="155" fill="#00D9D0" font-family="JetBrains Mono" font-size="11" font-weight="bold">ANALYSIS CORE</text>
+                  <text x="145" y="175" fill="#DCE9E9" font-family="JetBrains Mono" font-size="9">PARSING ARTIFACTS...</text>
+                  
+                  <!-- Scanning Beam -->
+                  <line x1="40" y1="20" x2="360" y2="20" stroke="#0FF6EC" stroke-width="2" opacity="0.6">
+                    <animate attributeName="y1" values="20;200;20" dur="4s" repeatCount="indefinite"/>
+                    <animate attributeName="y2" values="20;200;20" dur="4s" repeatCount="indefinite"/>
+                  </line>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="project-content">
+              <div class="project-badge">PROJECT CONCEPT 01</div>
+              <h3 class="project-title">Digital Forensics &amp; Evidence Analysis Tool</h3>
+              <p class="project-description">
+                A specialized cybersecurity project concept focused on organizing digital forensic information and supporting a systematic review of digital evidence. Engineered conceptually to streamline artifact examination, preserve chain of custody, and facilitate methodical incident triage.
+              </p>
+              
+              <div class="project-meta-box">
+                <span class="meta-label">ARCHITECTURE OBJECTIVE:</span>
+                <span class="meta-value">Forensic Data Triage &amp; Evidence Structuring</span>
+              </div>
+
+              <div class="project-action-row">
+                <button class="btn btn-outline btn-sm" onclick="openConceptModal('forensics')">
+                  <span>VIEW PROJECT BRIEF</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </button>
+                <span class="concept-indicator">CONCEPT READY</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 02 CARD -->
+          <div class="project-card reveal-right">
+            <div class="card-glow-edge"></div>
+            
+            <!-- Project Cyber Visualization -->
+            <div class="project-graphic-frame">
+              <div class="frame-tag-top">
+                <span>MODULE://APP_SEC</span>
+                <span class="tag-id">PRJ-02</span>
+              </div>
+              
+              <!-- Custom SVG Web App Sec Illustration -->
+              <div class="project-svg-wrap">
+                <svg viewBox="0 0 400 220" class="project-svg" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="220" fill="#04151C"/>
+                  <rect width="400" height="220" fill="url(#dotGrid)"/>
+                  
+                  <!-- Browser Frame Concept -->
+                  <rect x="40" y="30" width="320" height="160" rx="6" fill="#070D15" stroke="#0E4D4F" stroke-width="1.5"/>
+                  <line x1="40" y1="55" x2="360" y2="55" stroke="#0E4D4F" stroke-width="1"/>
+                  <circle cx="55" cy="42" r="3" fill="#087F80"/>
+                  <circle cx="65" cy="42" r="3" fill="#087F80"/>
+                  <circle cx="75" cy="42" r="3" fill="#087F80"/>
+                  
+                  <rect x="95" y="36" width="180" height="13" rx="3" fill="#04151C" stroke="#0E4D4F" stroke-width="1"/>
+                  <text x="105" y="46" fill="#0FF6EC" font-family="JetBrains Mono" font-size="8">https://target-app.local/auth</text>
+                  
+                  <!-- Vulnerability Assessment Grid -->
+                  <rect x="60" y="75" width="130" height="40" rx="3" fill="#04151C" stroke="#087F80" stroke-width="1"/>
+                  <text x="70" y="92" fill="#0FF6EC" font-family="JetBrains Mono" font-size="9">ENDPOINT AUDIT</text>
+                  <text x="70" y="106" fill="#9BAFB2" font-family="JetBrains Mono" font-size="8">STATUS: SCANNING</text>
+                  
+                  <rect x="210" y="75" width="130" height="40" rx="3" fill="#04151C" stroke="#0FF6EC" stroke-width="1"/>
+                  <text x="220" y="92" fill="#0FF6EC" font-family="JetBrains Mono" font-size="9">HEADER SANITY</text>
+                  <text x="220" y="106" fill="#00D9D0" font-family="JetBrains Mono" font-size="8">CSP / CORS / XSS</text>
+                  
+                  <rect x="60" y="130" width="280" height="45" rx="3" fill="#020911" stroke="#0E4D4F" stroke-width="1"/>
+                  <text x="75" y="150" fill="#0FF6EC" font-family="JetBrains Mono" font-size="9">STRUCTURED REPORT GENERATOR</text>
+                  <text x="75" y="165" fill="#DCE9E9" font-family="JetBrains Mono" font-size="8">Vulnerability categorization &amp; remediation roadmap</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="project-content">
+              <div class="project-badge">PROJECT CONCEPT 02</div>
+              <h3 class="project-title">Web Application Security Assessment Tool</h3>
+              <p class="project-description">
+                A project concept focused on assessing web application security, identifying potential vulnerabilities, and presenting findings in a structured, actionable way. Designed to assist developers and security researchers in systematically uncovering and prioritizing security flaws.
+              </p>
+              
+              <div class="project-meta-box">
+                <span class="meta-label">ARCHITECTURE OBJECTIVE:</span>
+                <span class="meta-value">Vulnerability Identification &amp; Structured Reporting</span>
+              </div>
+
+              <div class="project-action-row">
+                <button class="btn btn-outline btn-sm" onclick="openConceptModal('webapp')">
+                  <span>VIEW PROJECT BRIEF</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </button>
+                <span class="concept-indicator">CONCEPT READY</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROFESSIONAL STRENGTHS SECTION -->
+    <section id="strengths" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-tag"><span class="tag-hash">#</span> SEC_LOG_05</div>
+          <h2 class="section-title">PROFESSIONAL STRENGTHS</h2>
+          <p class="section-subtitle">Core competencies, cognitive methodologies, and collaborative attributes</p>
+        </div>
+
+        <div class="strengths-grid">
+          
+          <!-- Strength 01 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3 class="strength-title">Problem Solving</h3>
+            <p class="strength-desc">Structured decomposition of complex bugs and architectural security puzzles.</p>
+          </div>
+
+          <!-- Strength 02 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="strength-title">Quick Learner</h3>
+            <p class="strength-desc">Rapidly acquiring new frameworks, attack methodologies, and protocols.</p>
+          </div>
+
+          <!-- Strength 03 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="strength-title">Teamwork</h3>
+            <p class="strength-desc">Seamless collaboration with cross-functional technical teams and peer researchers.</p>
+          </div>
+
+          <!-- Strength 04 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3 class="strength-title">Analytical Thinking</h3>
+            <p class="strength-desc">Evidence-based analysis of vulnerabilities, system logs, and traffic patterns.</p>
+          </div>
+
+          <!-- Strength 05 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 class="strength-title">Communication Skills</h3>
+            <p class="strength-desc">Articulating complex technical vulnerabilities clearly to both technical and non-technical stakeholders.</p>
+          </div>
+
+          <!-- Strength 06 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="strength-title">Leadership</h3>
+            <p class="strength-desc">Driving collaborative engineering goals with initiative, accountability, and clarity.</p>
+          </div>
+
+          <!-- Strength 07 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="strength-title">Time Management</h3>
+            <p class="strength-desc">Prioritizing critical assessment vectors, academic demands, and project roadmaps.</p>
+          </div>
+
+          <!-- Strength 08 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+            </div>
+            <h3 class="strength-title">Adaptability</h3>
+            <p class="strength-desc">Thriving in dynamic environments where threat surfaces and toolsets evolve continuously.</p>
+          </div>
+
+          <!-- Strength 09 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3 class="strength-title">Creative Thinking</h3>
+            <p class="strength-desc">Thinking outside standard attack playbooks to discover subtle logic bypasses.</p>
+          </div>
+
+          <!-- Strength 10 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"/></svg>
+            </div>
+            <h3 class="strength-title">Self-Motivated</h3>
+            <p class="strength-desc">Relentless personal drive for continuous lab practice and deep self-guided security research.</p>
+          </div>
+
+          <!-- Strength 11 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="strength-title">Critical Thinking</h3>
+            <p class="strength-desc">Questioning security assumptions, inspecting defense layers, and validating evidence.</p>
+          </div>
+
+          <!-- Strength 12 -->
+          <div class="strength-card reveal-fade">
+            <div class="strength-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <h3 class="strength-title">Attention to Detail</h3>
+            <p class="strength-desc">Catching subtle configuration oversights, edge-case conditions, and code leakages.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CAREER OBJECTIVE SECTION -->
+    <section id="objective" class="section-padding bg-alt">
+      <div class="container">
+        <div class="career-objective-card reveal-fade">
+          <div class="objective-header">
+            <span class="mission-tag">// PROFESSIONAL TARGET PROTOCOL</span>
+            <span class="mission-badge">OP_STAGE: INTERNSHIP_SEARCH</span>
+          </div>
+
+          <div class="objective-body">
+            <div class="quote-symbol">&ldquo;</div>
+            <h3 class="objective-quote">
+              Seeking a <span class="cyan-highlight">Cyber Security Internship</span> to strengthen practical cybersecurity skills, with a particular interest in <span class="teal-highlight">ethical hacking</span>, <span class="cyan-highlight">security assessment</span>, and continuous learning.
+            </h3>
+            <div class="quote-symbol-close">&rdquo;</div>
+          </div>
+
+          <div class="objective-footer">
+            <div class="target-meta">
+              <span class="meta-dot"></span>
+              <span>CANDIDATE: DASARI VIVEK</span>
+            </div>
+            <div class="target-meta">
+              <span class="meta-dot"></span>
+              <span>FOCUS: ETHICAL HACKING &amp; VULNERABILITY AUDITING</span>
+            </div>
+            <div class="target-meta">
+              <span class="meta-dot"></span>
+              <span>READY: IMMEDIATE APPOINTMENT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT SECTION -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal-fade">
+          <div class="section-tag"><span class="tag-hash">#</span> SEC_LOG_06</div>
+          <h2 class="section-title">CONTACT ME</h2>
+          <p class="section-subtitle">Establish secure communication link with Dasari Vivek</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Detail Cards -->
+          <div class="contact-cards-col reveal-left">
+            
+            <!-- Email Card -->
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">DIRECT EMAIL</span>
+                <a href="mailto:vickydasari076@gmail.com" class="contact-val email-link">vickydasari076@gmail.com</a>
+              </div>
+              <button class="copy-btn" onclick="copyToClipboard('vickydasari076@gmail.com', this)" aria-label="Copy email">
+                <span class="copy-text">COPY</span>
+              </button>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">TELEPHONE</span>
+                <a href="tel:8247490669" class="contact-val">+91 8247490669</a>
+              </div>
+              <button class="copy-btn" onclick="copyToClipboard('8247490669', this)" aria-label="Copy phone number">
+                <span class="copy-text">COPY</span>
+              </button>
+            </div>
+
+            <!-- University Card -->
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0FF6EC" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">CAMPUS AFFILIATION</span>
+                <span class="contact-val">Acharya Nagarjuna University</span>
+                <span class="contact-sub">B.Tech Cyber Security Department</span>
+              </div>
+            </div>
+
+            <!-- Social Links Group -->
+            <div class="contact-channels-card">
+              <span class="channels-title">PROFESSIONAL NETWORKS</span>
+              <div class="channels-row">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                  <span>LinkedIn Placeholder</span>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span>GitHub Placeholder</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Direct Dispatch Form & Terminal Frame -->
+          <div class="contact-form-col reveal-right">
+            <div class="terminal-form-card">
+              <div class="terminal-header-bar">
+                <span class="prompt-text">TRANSMISSION://DISPATCH_MESSAGE</span>
+                <span class="enc-tag">SSL-TLS-256</span>
+              </div>
+
+              <form id="contactForm" class="contact-form" onsubmit="handleContactSubmit(event)">
+                <div class="form-group">
+                  <label for="senderName" class="form-label">IDENTIFIER / NAME</label>
+                  <div class="input-wrapper">
+                    <input type="text" id="senderName" required placeholder="e.g. Recruit Director / Security Lead" class="cyber-input">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail" class="form-label">RETURN PROTOCOL / EMAIL</label>
+                  <div class="input-wrapper">
+                    <input type="email" id="senderEmail" required placeholder="e.g. contact@organization.com" class="cyber-input">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderSubject" class="form-label">COMMUNICATION SUBJECT</label>
+                  <div class="input-wrapper">
+                    <input type="text" id="senderSubject" required placeholder="Cyber Security Internship Opportunity" class="cyber-input">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderMessage" class="form-label">PAYLOAD / MESSAGE</label>
+                  <div class="input-wrapper">
+                    <textarea id="senderMessage" rows="4" required placeholder="Detail your internship opening, team scope, or inquiry..." class="cyber-input"></textarea>
+                  </div>
+                </div>
+
+                <div class="form-action-row">
+                  <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                    <span class="btn-text">DISPATCH MESSAGE</span>
+                    <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  </button>
+                  <a href="mailto:vickydasari076@gmail.com?subject=Inquiry%20from%20Portfolio" class="btn btn-secondary btn-full">
+                    <span class="btn-text">EMAIL ME DIRECTLY</span>
+                  </a>
+                </div>
+
+                <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="cyber-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="footer-brand">DASARI VIVEK</span>
+        <span class="footer-tag">B.Tech Cyber Security | Acharya Nagarjuna University</span>
+      </div>
+      <div class="footer-right">
+        <span class="footer-status-pill">
+          <span class="status-dot"></span>
+          INTEGRITY: 100% OPERATIONAL
+        </span>
+        <span class="footer-copy">&copy; 2025–2029 Dasari Vivek. Crafted with Cyber Tech Standards.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Concept Modal for Project Briefs -->
+  <div id="conceptModal" class="modal-backdrop" aria-hidden="true" role="dialog">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-badge">SECURITY BRIEFING</span>
+          <h3 id="modalTitle" class="modal-title">PROJECT SPECIFICATION</h3>
+        </div>
+        <button class="modal-close" onclick="closeConceptModal()" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Content injected dynamically via JavaScript -->
+      </div>
+      <div class="modal-footer">
+        <span class="modal-footer-note">Verified Academic Project Architecture &bull; Dasari Vivek</span>
+        <button class="btn btn-secondary btn-sm" onclick="closeConceptModal()">CLOSE DOSSIER</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/cyber-matrix.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
